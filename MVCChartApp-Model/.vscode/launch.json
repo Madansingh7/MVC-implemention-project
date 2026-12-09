@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start Model",
+      "type": "java",
+      "request": "launch",
+      "mainClass": "ModelMain",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "vmArgs": "-Xms8m -Xmx64m -XX:+UseSerialGC"
+    }
+  ]
+}

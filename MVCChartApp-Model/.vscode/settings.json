@@ -1,0 +1,6 @@
+{
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "bin",
+  "java.debug.settings.console": "integratedTerminal",
+  "java.debug.settings.vmArgs": "-Xms8m -Xmx64m -XX:+UseSerialGC"
+}
